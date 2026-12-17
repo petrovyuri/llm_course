@@ -9,5 +9,8 @@ transformers==5.3.0
 accelerate>=1.15
 optimum-quanto>=0.2.7
 
+# В уроке 18.12 читаем задачи MBPP из файла Parquet на Hugging Face.
+pyarrow==20.0.0
+
 # Для запуска тестов
 pytest>=8.0

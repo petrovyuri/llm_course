@@ -1,0 +1,208 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5070",
+  "seed": 42,
+  "steps": 2000,
+  "comparisons": 1152,
+  "functions": 4,
+  "before": [
+    {
+      "value": 1,
+      "target": 2,
+      "expected": "больше",
+      "response": "count = 0\nfor word in input().split():\n    if len(word) < 2:\n        count += 1\nprint(count)"
+    },
+    {
+      "value": 2,
+      "target": 1,
+      "expected": "меньше",
+      "response": "count = 0\nfor word in input().split():\n    if len(word) < 2:\n        count += 1\nprint(count)"
+    },
+    {
+      "value": 2,
+      "target": 19,
+      "expected": "больше",
+      "response": "count = 0\nfor word in input().split():\n    if len(word) < 2:\n        count += 1\nprint(count)"
+    },
+    {
+      "value": 3,
+      "target": 3,
+      "expected": "равно",
+      "response": "count = 0\nfor word in input().split():\n    if len(word) < 3:\n        count += 1\nprint(count)"
+    },
+    {
+      "value": 4,
+      "target": 11,
+      "expected": "больше",
+      "response": "from random import choice\nword = choice(\"луна марс комета\".split())\nprint(\"Прочти наоборот:\", word[::-1])\nfor turn in range(4):\n    if input(\"> \").strip().lower() == word:\n        print(\"Победа!\")\n        break\n    print(\"Мимо\")\nelse:\n    print(\"Ответ:\", word)"
+    },
+    {
+      "value": 6,
+      "target": 15,
+      "expected": "больше",
+      "response": "from random import choice\nword = choice(\"луна марс комета\".split())\nprint(\"Прочти наоборот:\", word[::-1])\nfor turn in range(4):\n    if input(\"> \").strip().lower() == word:\n        print(\"Победа!\")\n        break\n    print(\"Мимо\")\nelse:\n    print(\"Ответ:\", word)"
+    },
+    {
+      "value": 8,
+      "target": 8,
+      "expected": "равно",
+      "response": "count = 0\nfor word in input().split():\n    if len(word) < 5:\n        count += 1\nprint(count)"
+    },
+    {
+      "value": 9,
+      "target": 10,
+      "expected": "больше",
+      "response": "count = 0\nfor word in input().split():\n    if len(word) < 5:\n        count += 1\nprint(count)"
+    },
+    {
+      "value": 10,
+      "target": 9,
+      "expected": "меньше",
+      "response": "count = 0\nfor word in input().split():\n    if len(word) < 5:\n        count += 1\nprint(count)"
+    },
+    {
+      "value": 11,
+      "target": 4,
+      "expected": "меньше",
+      "response": "from random import choice\nword = choice(\"луна марс комета\".split())\nprint(\"Прочти наоборот:\", word[::-1])\nfor turn in range(4):\n    if input(\"> \").strip().lower() == word:\n        print(\"Победа!\")\n        break\n    print(\"Мимо\")\nelse:\n    print(\"Ответ:\", word)"
+    },
+    {
+      "value": 12,
+      "target": 20,
+      "expected": "больше",
+      "response": "count = 0\nfor word in input().split():\n    if len(word) < 5:\n        count += 1\nprint(count)"
+    },
+    {
+      "value": 13,
+      "target": 13,
+      "expected": "равно",
+      "response": "count = 0\nfor word in input().split():\n    if len(word) < 5:\n        count += 1\nprint(count)"
+    },
+    {
+      "value": 15,
+      "target": 6,
+      "expected": "меньше",
+      "response": "count = 0\nfor word in input().split():\n    if len(word) < 6:\n        count += 1\nprint(count)"
+    },
+    {
+      "value": 18,
+      "target": 18,
+      "expected": "равно",
+      "response": "count = 0\nfor word in input().split():\n    if len(word) < 5:\n        count += 1\nprint(count)"
+    },
+    {
+      "value": 19,
+      "target": 2,
+      "expected": "меньше",
+      "response": "count = 0\nfor word in input().split():\n    if len(word) < 2:\n        count += 1\nprint(count)"
+    },
+    {
+      "value": 20,
+      "target": 12,
+      "expected": "меньше",
+      "response": "count = 0\nfor word in input().split():\n    if len(word) < 5:\n        count += 1\nprint(count)"
+    }
+  ],
+  "after": [
+    {
+      "value": 1,
+      "target": 2,
+      "expected": "больше",
+      "response": "меньше"
+    },
+    {
+      "value": 2,
+      "target": 1,
+      "expected": "меньше",
+      "response": "равно"
+    },
+    {
+      "value": 2,
+      "target": 19,
+      "expected": "больше",
+      "response": "больше"
+    },
+    {
+      "value": 3,
+      "target": 3,
+      "expected": "равно",
+      "response": "меньше"
+    },
+    {
+      "value": 4,
+      "target": 11,
+      "expected": "больше",
+      "response": "больше"
+    },
+    {
+      "value": 6,
+      "target": 15,
+      "expected": "больше",
+      "response": "больше"
+    },
+    {
+      "value": 8,
+      "target": 8,
+      "expected": "равно",
+      "response": "меньше"
+    },
+    {
+      "value": 9,
+      "target": 10,
+      "expected": "больше",
+      "response": "меньше"
+    },
+    {
+      "value": 10,
+      "target": 9,
+      "expected": "меньше",
+      "response": "больше"
+    },
+    {
+      "value": 11,
+      "target": 4,
+      "expected": "меньше",
+      "response": "меньше"
+    },
+    {
+      "value": 12,
+      "target": 20,
+      "expected": "больше",
+      "response": "больше"
+    },
+    {
+      "value": 13,
+      "target": 13,
+      "expected": "равно",
+      "response": "меньше"
+    },
+    {
+      "value": 15,
+      "target": 6,
+      "expected": "меньше",
+      "response": "меньше"
+    },
+    {
+      "value": 18,
+      "target": 18,
+      "expected": "равно",
+      "response": "меньше"
+    },
+    {
+      "value": 19,
+      "target": 2,
+      "expected": "меньше",
+      "response": "меньше"
+    },
+    {
+      "value": 20,
+      "target": 12,
+      "expected": "меньше",
+      "response": "меньше"
+    }
+  ],
+  "helper_request": "Напиши функцию hint для двух чисел с подсказками больше, меньше или равно.",
+  "helper": "def hint(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"равно\"",
+  "game_request": "Напиши игру «Угадай число» с подсказками «больше» и «меньше».",
+  "before_game": "from random import choice\nword = choice(\"луна марс комета\".split())\nprint(\"Прочти наоборот:\", word[::-1])\nfor turn in range(4):\n    if input(\"> \").strip().lower() == word:\n        print(\"Победа!\")\n        break\n    print(\"Мимо\")\nelse:\n    print(\"Ответ:\", word)",
+  "game": "больше"
+}
