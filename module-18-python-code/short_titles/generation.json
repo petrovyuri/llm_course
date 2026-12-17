@@ -1,0 +1,63 @@
+{
+  "base": "local_loops\\l4_h4\\model.safetensors",
+  "base_sha256": "35f1810b7321a73821a0921076e27ff394a08626326ad72852238e1b80407967",
+  "gpu": "NVIDIA GeForce RTX 5070",
+  "steps": 1600,
+  "seed": 73,
+  "probes": {
+    "after_greedy": {
+      "request": "Напиши игру Угадай число",
+      "code": "def start():\n    from random import randint\n    return randint(1, 20)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\n        break\nelse:\n    print(\"Ответ:\", target)\n",
+      "score": null,
+      "sha256": "5c2a121ca97bbb61bbe236d86a56129841b8f81df54019173917fed2261b0a98"
+    },
+    "after_beam_1": {
+      "request": "Напиши игру Угадай число",
+      "code": "def start():\n    from random import randint\n    return randint(1, 20)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\n        break\nelse:\n    print(\"Ответ:\", target)\n",
+      "score": -0.0012616797961214536,
+      "sha256": "5c2a121ca97bbb61bbe236d86a56129841b8f81df54019173917fed2261b0a98"
+    },
+    "after_beam_2": {
+      "request": "Напиши игру Угадай число",
+      "code": "def start():\n    from random import randint\n    a = randint(1, 9)\n    b = randint(1, 9)\n    print(a, \"+\", b)\n    return a + b\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\n        break\nelse:\n    print(\"Ответ:\", target)\n",
+      "score": -0.008181647820906206,
+      "sha256": "94ca79127b649a0e0f12132447ef83ba7a031bcbd7bc92d710d7817a4fd82002"
+    },
+    "after_beam_3": {
+      "request": "Напиши игру Угадай число",
+      "code": "def start():\n    from random import randint\n    a = randint(1, 9)\n    b = randint(1, 9)\n    print(a, \"*\", b)\n    return a * b\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\n        break\nelse:\n    print(\"Ответ:\", target)\n",
+      "score": -0.016456125009113847,
+      "sha256": "0a5650606cd51691bf400295e10c92e692e800e56498b883717b1e05cba084a0"
+    },
+    "after_beam_4": {
+      "request": "Напиши игру Угадай число",
+      "code": "def start():\n    from random import randint\n    for value < target)\n   \n    if value randint(1, 9)\n     return value\n          return a * b\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\n        break\nelse:\n    print(\"Ответ:\", target)\n",
+      "score": -0.03442089158485378,
+      "sha256": "75a577eecb8514a7bb815e60e56b68002a6eb4663ba6978f23da7bc61a2494a6"
+    },
+    "after_beam_5": {
+      "request": "Напиши игру Угадай число",
+      "code": "def start():\n    from random import randint\n    fromint(1, target)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\n        break\nelse:\n    print(\"Ответ:\", target)\n",
+      "score": -0.03940557015908731,
+      "sha256": "5de3437db3851d199bb64291503c45d26ec621ac8bcb3fc8a07b7abc9918c4c9"
+    },
+    "after_beam_6": {
+      "request": "Напиши игру Угадай число",
+      "code": "def start():\n    from random import randint\n    \"+\n  return \"))\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\n        break\nelse:\n    print(\"Ответ:\", target)\n",
+      "score": -0.04079983545386273,
+      "sha256": "1226014f8a6354676b51b4fb240946c9e79988a0be7e4baea00b338c535a5b47"
+    },
+    "after_beam_7": {
+      "request": "Напиши игру Угадай число",
+      "code": "def start():\n    from random import randint\n    return randint(1, 20)\n\ndef feedback(value, target):\n    if value == target:\n        return \"Верно!\"\n    return \"Ошибка\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\n        break\nelse:\n    print(\"Ответ:\", target)\n",
+      "score": -0.042145976424217226,
+      "sha256": "135a2ee837a452161e286ad971c78de92f5a6a98fd0d99c0b16b702b31845ec3"
+    },
+    "after_beam_8": {
+      "request": "Напиши игру Угадай число",
+      "code": "def start():\n    from random import randint\n    a = randint(1, 9)\n    b = randint(1, 9)\n    print(a, \"+\", b)\n    return a + b\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\nelse:\n     break\nelse:\n    print(\"Ответ:\", target)\n",
+      "score": -0.05602859150279652,
+      "sha256": "3fbe4c2252333195c2664cc924cb4d15056ce274f5d7bdcbcbf4a613c4ce82cd"
+    }
+  }
+}

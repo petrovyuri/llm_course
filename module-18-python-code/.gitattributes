@@ -1,0 +1,5 @@
+# Для сравнения SHA-256 нужны исходные байты ответа модели, в том числе переводы строк.
+generated_number_game.py -text
+beam_2.txt -text
+local_loops/named_1.txt -text
+short_titles/after_greedy.txt -text

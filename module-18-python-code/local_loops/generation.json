@@ -1,0 +1,165 @@
+{
+  "base": "number_model.safetensors",
+  "gpu": "NVIDIA GeForce RTX 5070",
+  "steps": [
+    3200,
+    2400
+  ],
+  "seeds": [
+    41,
+    59
+  ],
+  "mbpp": 0,
+  "probes": {
+    "short_1": {
+      "request": "Напиши игру «Угадай число» с подсказками «больше» и «меньше».",
+      "score": null,
+      "code": "def start():\n    return int(input(\"Эталон: \"))\n\n",
+      "sha256": "e2a185eb05094263b01c3182300eaff4e18b30d182a8ef1b8a5f9ea4b9424576"
+    },
+    "detailed_1": {
+      "request": "Напиши игру «Угадай число» с подсказками «больше» и «меньше». Загадай случайное число от 1 до 20. Подсказывай больше или меньше, при совпадении скажи Верно. Дай 5 попыток. Остановись при успехе, иначе в конце покажи ответ.",
+      "score": -0.007196196100928567,
+      "code": "def start():\n    return int(5):\n    value = randint(1, 9)\n    b = randint(1, 9)\n    print(a, \"+\", b)\n    return a + b\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\n        break\nelse:\n    print(\"Ответ:\", target)\n",
+      "sha256": "2da95c0b625031e8c038ed4096e16821b8f28a6f605c8ad494b9f5be6e229298"
+    },
+    "detailed_2": {
+      "request": "Напиши игру «Угадай число» с подсказками «больше» и «меньше». Загадай случайное число от 1 до 20. Подсказывай больше или меньше, при совпадении скажи Верно. Дай 5 попыток. Остановись при успехе, иначе в конце покажи ответ.",
+      "score": -0.010636133497411554,
+      "code": "def start():\n    return int(5):\n    a = randint(1, 9)\n    b = randint(1, 9)\n    print(a, \"+\", b)\n    return a + b\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\n        break\nelse:\n    print(\"Ответ:\", target)\n",
+      "sha256": "48eec56146c8ba34302e97b2812fcb97fee37288bc1bf78511c39528d255ca03"
+    },
+    "detailed_3": {
+      "request": "Напиши игру «Угадай число» с подсказками «больше» и «меньше». Загадай случайное число от 1 до 20. Подсказывай больше или меньше, при совпадении скажи Верно. Дай 5 попыток. Остановись при успехе, иначе в конце покажи ответ.",
+      "score": -0.012763760306618431,
+      "code": "def start():\n    return int(5):\n    return randint(input(\"бо�():\n   b = randint(1, 9)\n    print(a, \"+\", b)\n    return a + b\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\n        break\nelse:\n    print(\"Ответ:\", target)\n",
+      "sha256": "473f5bc5b4f08efb57c6c79d376a616dc4e6e2a7d9bba47cf5254c27f2f8f242"
+    },
+    "detailed_4": {
+      "request": "Напиши игру «Угадай число» с подсказками «больше» и «меньше». Загадай случайное число от 1 до 20. Подсказывай больше или меньше, при совпадении скажи Верно. Дай 5 попыток. Остановись при успехе, иначе в конце покажи ответ.",
+      "score": -0.020356705931366466,
+      "code": "def start():\n    return int(5):\n    return randint(input(\"бо�():\n         print(feedback(value, target)\n    if value == target:\n  return a * b\n  break\nelse:\n    print(\"Ответветал\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\n        break\nelse:\n    print(\"Ответ:\", target)\n",
+      "sha256": "f36814483519a8c5dff8dcc8cbb81ad793fcc2b32209d2631597c60190ae945c"
+    },
+    "detailed_5": {
+      "request": "Напиши игру «Угадай число» с подсказками «больше» и «меньше». Загадай случайное число от 1 до 20. Подсказывай больше или меньше, при совпадении скажи Верно. Дай 5 попыток. Остановись при успехе, иначе в конце покажи ответ.",
+      "score": -0.0254609717935475,
+      "code": "def start():\n    return int(5):\n    value = randint(1, 9)\n    b = randint(1, 9)\n    print(a, \"+\", b)\n    return a + b\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(feedback(5):\n     value = int(input(\"Число: \"))\n    print(feedback(value, target))\n",
+      "sha256": "06ea048b1b6f45095154ee9d91c0b944402da6aae6fb5c25ccb98e679806eb4c"
+    },
+    "detailed_6": {
+      "request": "Напиши игру «Угадай число» с подсказками «больше» и «меньше». Загадай случайное число от 1 до 20. Подсказывай больше или меньше, при совпадении скажи Верно. Дай 5 попыток. Остановись при успехе, иначе в конце покажи ответ.",
+      "score": -0.02930252685159596,
+      "code": "def start():\n    return int(5):\n    a = randint(1, 9)\n    b = randint(1, 9)\n    print(a, \"+\", b)\n    return a + b\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(feedback(5):\n     value = int(input(\"Число: \"))\n    print(feedback(value, target))\n",
+      "sha256": "46ef14e19a914c0e6af9e4b25aa03a578825cf7f98e46494441e210a332a26db"
+    },
+    "detailed_7": {
+      "request": "Напиши игру «Угадай число» с подсказками «больше» и «меньше». Загадай случайное число от 1 до 20. Подсказывай больше или меньше, при совпадении скажи Верно. Дай 5 попыток. Остановись при успехе, иначе в конце покажи ответ.",
+      "score": -0.04107041596287516,
+      "code": "def start():\n    return int(5):\n    value = randint(1, 9)\n    b = randint(1, 9)\n    print(a, \"+\", b)\n    return a + b\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\n        break\nelse:\n    print(\"б, target)\nelse:\nelse:\n",
+      "sha256": "19c6da0f879814dcab4f5e8be4bca569fd653a06d9b0d000c8f5be6d02c67b5c"
+    },
+    "detailed_8": {
+      "request": "Напиши игру «Угадай число» с подсказками «больше» и «меньше». Загадай случайное число от 1 до 20. Подсказывай больше или меньше, при совпадении скажи Верно. Дай 5 попыток. Остановись при успехе, иначе в конце покажи ответ.",
+      "score": -0.05427566308241624,
+      "code": "def start():\n    return int(5):\n    return randint(input(\"бсло:\n       print(feedback(value, target)\n    if value == target:\n  return a * b\n  break\nelse:\n    print(\"Ответалоньше\"\n  return \"больше\"\n    if value > target:\n        break\nprint(\"бкалон:\n",
+      "sha256": "44c03bb44119188378119e7189bf7d02fabe1363b4871891e9bbb680c6dd2bc6"
+    },
+    "named_1": {
+      "request": "Напиши игру «Угадай число». Выбери случайное число от 1 до 20. Подсказывай больше или меньше, при равенстве скажи Верно. Число попыток: 5. Заверши при совпадении, иначе в конце покажи ответ.",
+      "score": -0.0009123049275849456,
+      "code": "def start():\n    from random import randint\n    return randint(1, 20)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\n        break\nelse:\n    print(\"Ответ:\", target)\n",
+      "sha256": "5c2a121ca97bbb61bbe236d86a56129841b8f81df54019173917fed2261b0a98"
+    },
+    "named_2": {
+      "request": "Напиши игру «Угадай число». Выбери случайное число от 1 до 20. Подсказывай больше или меньше, при равенстве скажи Верно. Число попыток: 5. Заверши при совпадении, иначе в конце покажи ответ.",
+      "score": -0.015656921171372937,
+      "code": "def start():\n    from random import randint\n    return randint(1, 30)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\n        break\nelse:\n    print(\"Ответ:\", target)\n",
+      "sha256": "37d23861883cb991959ae6d4d6b8ad6a1e620a75ae02a3010949ccc71f0016ef"
+    },
+    "named_3": {
+      "request": "Напиши игру «Угадай число». Выбери случайное число от 1 до 20. Подсказывай больше или меньше, при равенстве скажи Верно. Число попыток: 5. Заверши при совпадении, иначе в конце покажи ответ.",
+      "score": -0.015997350856822024,
+      "code": "def start():\n    from random import randint\n    return randint(1, 10)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\n        break\nelse:\n    print(\"Ответ:\", target)\n",
+      "sha256": "7948671f3e61d00a5b3d1b6d433be726b037364288a70b6bba21f40556d0a755"
+    },
+    "named_4": {
+      "request": "Напиши игру «Угадай число». Выбери случайное число от 1 до 20. Подсказывай больше или меньше, при равенстве скажи Верно. Число попыток: 5. Заверши при совпадении, иначе в конце покажи ответ.",
+      "score": -0.02724459171295166,
+      "code": "def start():\n    from random import randint\n    a = randint(1, 9)\n    b = randint(1, 9)\n    print(a, \"+\", b)\n    return a + b\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\n        break\nelse:\n    print(\"Ответ:\", target)\n",
+      "sha256": "94ca79127b649a0e0f12132447ef83ba7a031bcbd7bc92d710d7817a4fd82002"
+    },
+    "named_5": {
+      "request": "Напиши игру «Угадай число». Выбери случайное число от 1 до 20. Подсказывай больше или меньше, при равенстве скажи Верно. Число попыток: 5. Заверши при совпадении, иначе в конце покажи ответ.",
+      "score": -0.029052630066871643,
+      "code": "def start():\n    from random import randint\n    return randint(1, 20)\n\ndef feedback(value, target):\n    if value < target:\n        return \"Верно!\"\n    return \"Ошибка\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\n        break\nelse:\n    print(\"Ответ:\", target)\n",
+      "sha256": "8f363c158d3e09bc0f1431421f5faa0875efdff22caac5d7396dadac7b458303"
+    },
+    "named_6": {
+      "request": "Напиши игру «Угадай число». Выбери случайное число от 1 до 20. Подсказывай больше или меньше, при равенстве скажи Верно. Число попыток: 5. Заверши при совпадении, иначе в конце покажи ответ.",
+      "score": -0.036927846170240836,
+      "code": "def start():\n    from random import randint\n    return randint(1, 20)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\n        break\nelse:\n    print(\"Отло:\nelse:\nelse:\nelse:\nelse:\nelse:\nelse:\nelse:\nelse:\nelse:\nelse:\nelse:\nelse:\nelse:\nelse:\nelse:\nelse:\nelse:\nelse:\nelse:\nelse:\nelse:\nelse:\n",
+      "sha256": "cd824dff152bb05ef9f2c20e339d0bb31376f52e75458b70d3ba90cc5f2b6228"
+    },
+    "named_7": {
+      "request": "Напиши игру «Угадай число». Выбери случайное число от 1 до 20. Подсказывай больше или меньше, при равенстве скажи Верно. Число попыток: 5. Заверши при совпадении, иначе в конце покажи ответ.",
+      "score": -0.038084188121959475,
+      "code": "def start():\n    from random import randint\n    return randint(1, 20)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(feedback(5):\n     value = int(input(\"Число: \"))\n    print(feedback(value, target))\n",
+      "sha256": "742fd00aae48b7e8f828b3044052b42c9a3971e3176ecda26ec5741c4c20caa9"
+    },
+    "named_8": {
+      "request": "Напиши игру «Угадай число». Выбери случайное число от 1 до 20. Подсказывай больше или меньше, при равенстве скажи Верно. Число попыток: 5. Заверши при совпадении, иначе в конце покажи ответ.",
+      "score": -0.038627993109767424,
+      "code": "def start():\n    from random import randint\n    return randint(1, 20)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(feedback(3):\n     value = int(input(\"Число: \"))\n    print(feedback(value, target))\n",
+      "sha256": "5fa3b316101224a8b534c5ae75a7dc3eec1c045445ffbf54b4fa84f809d94a5d"
+    },
+    "course_1": {
+      "request": "Программа. Выбери случайное число от 1 до 20. Подсказывай больше или меньше, при равенстве скажи Верно. Число попыток: 5. Заверши при совпадении, иначе в конце покажи ответ.",
+      "score": -0.0010319536411634055,
+      "code": "def start():\n    from random import randint\n    return randint(1, 20)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\n        break\nelse:\n    print(\"Ответ:\", target)\n",
+      "sha256": "5c2a121ca97bbb61bbe236d86a56129841b8f81df54019173917fed2261b0a98"
+    },
+    "course_2": {
+      "request": "Программа. Выбери случайное число от 1 до 20. Подсказывай больше или меньше, при равенстве скажи Верно. Число попыток: 5. Заверши при совпадении, иначе в конце покажи ответ.",
+      "score": -0.01701996955403521,
+      "code": "def start():\n    from random import randint\n    return randint(1, 20)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(feedback(5):\n     value = int(input(\"Число: \"))\n    print(feedback(value, target))\n",
+      "sha256": "742fd00aae48b7e8f828b3044052b42c9a3971e3176ecda26ec5741c4c20caa9"
+    },
+    "course_3": {
+      "request": "Программа. Выбери случайное число от 1 до 20. Подсказывай больше или меньше, при равенстве скажи Верно. Число попыток: 5. Заверши при совпадении, иначе в конце покажи ответ.",
+      "score": -0.01868774993288005,
+      "code": "def start():\n    from random import randint\n    return randint(1, 20)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nprint(\"Эталон:\", target)\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n",
+      "sha256": "1b8675e27bc9d7b2e8ae42d96a7aba63e7161449fa2bd4327402ed7834265d41"
+    },
+    "course_4": {
+      "request": "Программа. Выбери случайное число от 1 до 20. Подсказывай больше или меньше, при равенстве скажи Верно. Число попыток: 5. Заверши при совпадении, иначе в конце покажи ответ.",
+      "score": -0.026151446477035805,
+      "code": "def start():\n    from random import randint\n    return randint(1, 20)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(feedback(3):\n     value = int(input(\"Число: \"))\n    print(feedback(value, target))\n",
+      "sha256": "5fa3b316101224a8b534c5ae75a7dc3eec1c045445ffbf54b4fa84f809d94a5d"
+    },
+    "course_5": {
+      "request": "Программа. Выбери случайное число от 1 до 20. Подсказывай больше или меньше, при равенстве скажи Верно. Число попыток: 5. Заверши при совпадении, иначе в конце покажи ответ.",
+      "score": -0.028707896509478168,
+      "code": "def start():\n    from random import randint\n    return randint(1, 20)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(feedback(5):\n     value = int(input(\"Число: \"))\n        print(\"Ответ:\", target)\n    print(\"Число:\", target)\n",
+      "sha256": "25076626fab2bd9e2b39bfd2d91a3b72c4fb21ecee991412fd4525b75c0dc598"
+    },
+    "course_6": {
+      "request": "Программа. Выбери случайное число от 1 до 20. Подсказывай больше или меньше, при равенстве скажи Верно. Число попыток: 5. Заверши при совпадении, иначе в конце покажи ответ.",
+      "score": -0.030918139283375074,
+      "code": "def start():\n    from random import randint\n    return randint(1, 30)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\n        break\nelse:\n    print(\"Ответ:\", target)\n",
+      "sha256": "37d23861883cb991959ae6d4d6b8ad6a1e620a75ae02a3010949ccc71f0016ef"
+    },
+    "course_7": {
+      "request": "Программа. Выбери случайное число от 1 до 20. Подсказывай больше или меньше, при равенстве скажи Верно. Число попыток: 5. Заверши при совпадении, иначе в конце покажи ответ.",
+      "score": -0.031397278590868875,
+      "code": "def start():\n    from random import randint\n    return randint(1, 20)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(feedback(3):\n     value = int(input(\"Число: \"))\n        print(\"Ответ:\", target)\n    print(\"Число:\", target)\n",
+      "sha256": "305d26316acef1478ba483175ca6f9c7dfaaf11dbb0d0978db2a6bde341907d9"
+    },
+    "course_8": {
+      "request": "Программа. Выбери случайное число от 1 до 20. Подсказывай больше или меньше, при равенстве скажи Верно. Число попыток: 5. Заверши при совпадении, иначе в конце покажи ответ.",
+      "score": -0.03349210882699618,
+      "code": "def start():\n    from random import randint\n    return randint(1, 10)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\n        break\nelse:\n    print(\"Ответ:\", target)\n",
+      "sha256": "7948671f3e61d00a5b3d1b6d433be726b037364288a70b6bba21f40556d0a755"
+    }
+  }
+}

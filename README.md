@@ -2,7 +2,7 @@
 
 Учебный код к курсу [«Математика LLM - Создаём ChatGPT своими руками с нуля»](https://stepik.org/a/276236) на Stepik. Автор курса - Юрий Петров.
 
-Здесь мы шаг за шагом собираем миниатюрную GPT-модель на PyTorch: от подготовки текста и токенизации до механизма внимания, трансформер-блока, обучения, генерации текста с управляемым сэмплированием и дообучения на парах «вопрос - ответ». В финале открываем настоящие модели на Hugging Face и публикуем там свою.
+Здесь мы шаг за шагом собираем миниатюрную GPT-модель на PyTorch: от подготовки текста и токенизации до механизма внимания, трансформер-блока, обучения, генерации текста с управляемым сэмплированием и дообучения на парах «вопрос - ответ». В модуле 17 открываем готовые модели на Hugging Face и публикуем там свою. В модуле 18 учим SimpleLLM писать код на Python и проверяем игру, которую она сгенерировала.
 
 ## Интерактивные демо
 
@@ -34,11 +34,13 @@
 | [module-15-sampling](module-15-sampling/) | Температура, top-k, top-p | `sampling.py` |
 | [module-16-finetuning](module-16-finetuning/) | Дообучение на парах «вопрос - ответ», чат с остановкой по EOS | `qa_data.py`, `qa_dataset.py`, `finetune.py`, `chat.py` |
 | [module-17-hugging-face](module-17-hugging-face/) | Настоящие модели с Hugging Face, `generate()`, chat template, квантизация, публикация своей модели | `compare_gpt2.py`, `hf_generate.py`, `hf_chat.py`, `quant_manual.py`, `publish.py` |
+| [module-18-python-code](module-18-python-code/) | От комментария к функции, задачи по справке Python и игра *Угадай число* | `code_lab.py`, `doc_lab.py`, `free_lab.py`, `local_loop_lab.py`, `short_title_lab.py` |
 
 ## Требования
 
 - Python 3.11
-- Зависимости из [requirements.txt](requirements.txt): `torch` 2.10 (CPU), `transformers` 5.3, а для модуля 17 ещё `accelerate` и `optimum-quanto`
+- Зависимости из [requirements.txt](requirements.txt): `torch` 2.10, `transformers` 5.3, а для модуля 17 ещё `accelerate` и `optimum-quanto`
+- В модуле 18 первый опыт можно провести на CPU. С урока 18.6 для обучения и генерации нужны видеокарта NVIDIA и сборка PyTorch с CUDA. Для самостоятельной загрузки задач MBPP используется `pyarrow`.
 
 При первом запуске `transformers` скачает токенизатор `gpt2` из интернета. В модуле 17 скачаются и сами модели, около 0,8 ГБ: GPT-2 и SmolLM2-135M-Instruct.
 
@@ -85,6 +87,16 @@ python -m pytest -q
 > На Windows для корректного вывода символов вроде `×·Σ` задайте кодировку:
 > `set PYTHONIOENCODING=utf-8` (cmd) или `$env:PYTHONIOENCODING="utf-8"` (PowerShell).
 
+## Как запустить игру из модуля 18
+
+Из корня репозитория можно сразу запустить проверенный ответ SimpleLLM. Веса и видеокарта для игры не нужны.
+
+```bash
+python module-18-python-code/short_titles/generated_number_game.py
+```
+
+В [README модуля 18](module-18-python-code/README.md) показано, как повторить обучение, задать свой вопрос и проверить сгенерированную игру в 23 партиях.
+
 ## Тесты
 
 Начиная с модуля 9 к коду прилагаются тесты (`test_*.py`). Прогнать все тесты во всех модулях:
@@ -95,4 +107,4 @@ for dir in module-*/; do
 done
 ```
 
-Тестам модуля 17 нужны обученные веса `chat_model.pth`, а при первом запуске ещё и интернет: они скачивают GPT-2 и SmolLM2. Как получить веса, написано в [README модуля](module-17-hugging-face/README.md).
+В модулях 17 и 18 тесты Hugging Face используют веса `chat_model.pth`. При первом запуске они скачивают GPT-2 и SmolLM2. Как получить веса, написано в [README модуля 17](module-17-hugging-face/README.md).

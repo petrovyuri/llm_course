@@ -1,0 +1,53 @@
+{
+  "width": 8,
+  "probes": {
+    "beam_1": {
+      "request": "Программа. Выбери случайное число от 1 до 20. Подсказывай больше или меньше, при равенстве скажи Верно. Число попыток: 5. Заверши при совпадении, иначе в конце покажи ответ.",
+      "score": -0.0019316392880614087,
+      "code": "def start():\n    from random import randint\n    return randint(1, 20)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value < target:\n        break\nelse:\n    print(\"Ответ:\", target)\n",
+      "sha256": "234221c091ec5f8bcf1b2cf6a33695c1a6444ae827f603adea45346ebbbc54ee"
+    },
+    "beam_2": {
+      "request": "Программа. Выбери случайное число от 1 до 20. Подсказывай больше или меньше, при равенстве скажи Верно. Число попыток: 5. Заверши при совпадении, иначе в конце покажи ответ.",
+      "score": -0.01177172250645135,
+      "code": "def start():\n    from random import randint\n    return randint(1, 20)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\n        break\nelse:\n    print(\"Ответ:\", target)\n",
+      "sha256": "5c2a121ca97bbb61bbe236d86a56129841b8f81df54019173917fed2261b0a98"
+    },
+    "beam_3": {
+      "request": "Программа. Выбери случайное число от 1 до 20. Подсказывай больше или меньше, при равенстве скажи Верно. Число попыток: 5. Заверши при совпадении, иначе в конце покажи ответ.",
+      "score": -0.01630133353859369,
+      "code": "def start():\n    from random import randint\n    return randint(1, 20)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nprint(\"Эталон:\", target)\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n",
+      "sha256": "1b8675e27bc9d7b2e8ae42d96a7aba63e7161449fa2bd4327402ed7834265d41"
+    },
+    "beam_4": {
+      "request": "Программа. Выбери случайное число от 1 до 20. Подсказывай больше или меньше, при равенстве скажи Верно. Число попыток: 5. Заверши при совпадении, иначе в конце покажи ответ.",
+      "score": -0.018107166854284144,
+      "code": "def start():\n    from random import randint\n    return randint(1, 20)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value[: \"))\n       break\nelse:\n    print(\"Ответ:\", target)\n",
+      "sha256": "440af7ea25b8ac97277ca35994c20dedded65d4321b01b6bbedb0f77e2ac2fcf"
+    },
+    "beam_5": {
+      "request": "Программа. Выбери случайное число от 1 до 20. Подсказывай больше или меньше, при равенстве скажи Верно. Число попыток: 5. Заверши при совпадении, иначе в конце покажи ответ.",
+      "score": -0.01879968309915194,
+      "code": "def start():\n    from random import randint\n    return randint(1, 20)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value[:\n         break\nelse:\n    print(\"Ответ:\", target)\n",
+      "sha256": "e4857976d5e70cdfb966088fd128bc7b7c229159d6ef056d8bc9ebb8087a3e71"
+    },
+    "beam_6": {
+      "request": "Программа. Выбери случайное число от 1 до 20. Подсказывай больше или меньше, при равенстве скажи Верно. Число попыток: 5. Заверши при совпадении, иначе в конце покажи ответ.",
+      "score": -0.031195861037059496,
+      "code": "def start():\n    from random import randint\n    return randint(1, 20)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value > target:\n        break\nelse:\n    print(\"Ответ:\", target)\n",
+      "sha256": "6b507a32a7eebe8bdb12c613296774aee6818e40d9585336e3510e33b1b9f088"
+    },
+    "beam_7": {
+      "request": "Программа. Выбери случайное число от 1 до 20. Подсказывай больше или меньше, при равенстве скажи Верно. Число попыток: 5. Заверши при совпадении, иначе в конце покажи ответ.",
+      "score": -0.0370109619632844,
+      "code": "def start():\n    from random import randint\n    return randint(1, 10)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value < target:\n        break\nelse:\n    print(\"Ответ:\", target)\n",
+      "sha256": "def96e4db7a684f4f8452707c97736a16c10a46971dcf63f101ff46ed1e64eb6"
+    },
+    "beam_8": {
+      "request": "Программа. Выбери случайное число от 1 до 20. Подсказывай больше или меньше, при равенстве скажи Верно. Число попыток: 5. Заверши при совпадении, иначе в конце покажи ответ.",
+      "score": -0.043262923059384686,
+      "code": "def start():\n    from random import randint\n    return randint(1, 20)\n\ndef feedback(value, target):\n    if value < target:\n        return \"больше\"\n    if value > target:\n        return \"меньше\"\n    return \"Верно!\"\n\ntarget = start()\nfor _ in range(5):\n    value = int(input(\"Число: \"))\n    print(feedback(value, target))\n    if value == target:\n        break\nelse:\n                                                               return \"Верно!\"\n\n",
+      "sha256": "028213e66fe23eba5ca7a3fade4b01549c2f221c3a19609f76f8f57483915606"
+    }
+  }
+}
